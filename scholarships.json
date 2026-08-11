@@ -1,0 +1,121 @@
+[
+  {
+      "name": "Chinese Government Scholarship (CSC)",
+      "country": "China",
+      "degree": ["Bachelor's", "Master's", "PhD"],
+      "field": ["Computer Science", "Engineering", "Business", "Sciences", "Humanities"],
+      "funding_type": "Fully funded / varies by scholarship route",
+      "academic_requirement": "Varies by university and scholarship route",
+      "eligibility": "Non-Chinese international applicants who meet the requirements of the selected scholarship programme and host university",
+      "deadline": "Varies by application route and university",
+      "official_url": "https://www.campuschina.org/"
+    },
+
+    {
+      "name": "Global Korea Scholarship (GKS)",
+      "country": "South Korea",
+      "degree": ["Bachelor's", "Master's", "PhD"],
+      "field": ["Computer Science", "Engineering", "Business", "Sciences", "Humanities"],
+      "funding_type": "Fully funded",
+      "academic_requirement": "Generally 80% or higher cumulative academic performance for degree programmes",
+      "eligibility": "International students who meet the nationality, academic, age and programme requirements",
+      "deadline": "Varies by programme and application route",
+      "official_url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do"
+    },
+
+    {
+      "name": "MEXT Scholarship",
+      "country": "Japan",
+      "degree": ["Bachelor's", "Master's", "PhD"],
+      "field": ["Computer Science", "Engineering", "Sciences", "Humanities"],
+      "funding_type": "Fully funded",
+      "academic_requirement": "Varies by scholarship category",
+      "eligibility": "International students who meet the requirements of the relevant MEXT scholarship category",
+      "deadline": "Varies by country, embassy and scholarship category",
+      "official_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+    },
+
+    {
+      "name": "Turkye Scholarships",
+      "country": "Turkye",
+      "degree": ["Bachelor's", "Master's", "PhD"],
+      "field": ["Computer Science", "Engineering", "Business", "Sciences", "Humanities"],
+      "funding_type": "Fully funded",
+      "academic_requirement": "Generally 70% minimum for Bachelor's and 75% for graduate programmes",
+      "eligibility": "International applicants who meet the programme's nationality, academic and age requirements",
+      "deadline": "Varies by annual application cycle",
+      "official_url": "https://www.turkiyeburslari.gov.tr/"
+    },
+
+    {
+      "name": "Stipendium Hungaricum",
+      "country": "Hungary",
+      "degree": ["Bachelor's", "Master's", "PhD"],
+      "field": ["Computer Science", "Engineering", "Business", "Sciences", "Humanities"],
+      "funding_type": "Fully funded / major scholarship support",
+      "academic_requirement": "Varies by study programme and sending partner",
+      "eligibility": "Applicants from eligible partner countries who meet programme and university requirements",
+      "deadline": "Varies by annual application cycle",
+      "official_url": "https://stipendiumhungaricum.hu/"
+    },
+
+    {
+      "name": "Australia Awards Scholarships",
+      "country": "Australia",
+      "degree": ["Master's"],
+      "field": ["Development-related fields", "Engineering", "Agriculture", "Health", "Education"],
+      "funding_type": "Fully funded",
+      "academic_requirement": "Varies by country and programme",
+      "eligibility": "Citizens of participating countries who meet their country's specific requirements",
+      "deadline": "Varies by annual intake",
+      "official_url": "https://www.dfat.gov.au/people-to-people/australia-awards"
+    },
+
+    {
+      "name": "Erasmus Mundus Joint Masters",
+      "country": "Europe",
+      "degree": ["Master's"],
+      "field": ["Computer Science", "Engineering", "Business", "Sciences", "Humanities"],
+      "funding_type": "Fully funded scholarship available",
+      "academic_requirement": "Normally requires a Bachelor's degree or equivalent",
+      "eligibility": "Students worldwide who meet the requirements of the specific Erasmus Mundus programme",
+      "deadline": "Varies by individual programme",
+      "official_url": "https://erasmus-plus.ec.europa.eu/"
+    },
+
+    {
+      "name": "Commonwealth Master's Scholarships",
+      "country": "United Kingdom",
+      "degree": ["Master's"],
+      "field": ["Computer Science", "Engineering", "Sciences", "Health", "Education", "Social Sciences"],
+      "funding_type": "Fully funded",
+      "academic_requirement": "Varies according to scholarship and university requirements",
+      "eligibility": "Citizens of eligible Commonwealth countries, including Malawi",
+      "deadline": "Varies by annual application cycle",
+      "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/"
+    },
+
+    {
+      "name": "DAAD Scholarships",
+      "country": "Germany",
+      "degree": ["Master's", "PhD", "Research"],
+      "field": ["Computer Science", "Engineering", "Sciences", "Business", "Humanities"],
+      "funding_type": "Varies by programme",
+      "academic_requirement": "Varies by individual DAAD programme",
+      "eligibility": "International students and researchers who meet the requirements of the specific DAAD programme",
+      "deadline": "Varies by scholarship programme",
+      "official_url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
+    },
+    
+    {
+      "name": "Fulbright Foreign Student Program",
+      "country": "United States",
+      "degree": ["Master's", "PhD", "Research"],
+      "field": ["Computer Science", "Engineering", "Sciences", "Business", "Humanities"],
+      "funding_type": "Fully funded / varies by country programme",
+      "academic_requirement": "Generally requires an undergraduate degree and country-specific academic requirements",
+      "eligibility": "International students who meet the requirements of their country's Fulbright programme",
+      "deadline": "Varies by country",
+      "official_url": "https://foreign.fulbrightonline.org/"
+    }
+  ]
